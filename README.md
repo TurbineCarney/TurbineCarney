@@ -1,16 +1,25 @@
-## Hi there 👋
+# Howdy, I'm TurbineCarney ⌨️
 
-<!--
-**TurbineCarney/TurbineCarney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer who enjoys meditation
 
-Here are some ideas to get you started:
+> Hey all, I'm a security engineer. Diving into Dart. Writes TypeScript, React & Node.js. Enjoys gardening and sci-fi novels.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `HTML & CSS` · `Scala` · `Python & pandas` · `C++` · `Swift & iOS` · `C`
+
+### What I'm up to
+
+- 📍 Around Copenhagen, Denmark
+- 🔨 Building a tool that scratches my own itch
+
+### Quick intro
+
+- 🌱 Learning Estonian and Spanish
+- 🗣️ Speaks Croatian & Polish
+- 🎯 Interested in distributed systems and CSS
+
+### Away from the keyboard
+
+- Never far from reading papers
+- Weekends are for side projects and long walks
+
+_Feel free to reach out if something here resonates._
